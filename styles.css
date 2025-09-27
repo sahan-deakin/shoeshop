@@ -1,0 +1,138 @@
+body {
+    font-family: 'Arial', sans-serif;
+    padding-top: 76px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.banner {
+    height: 500px;
+    position: relative;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.banner-content {
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 700px;
+    margin-left: 150px;
+    text-align: right;
+}
+
+.category-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    padding: 20px 0;
+    scrollbar-width: thin;
+}
+
+.category-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.category-scroll::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.category-card {
+    min-width: 180px;
+    flex: 0 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.category-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.category-card .card-body {
+    text-align: center;
+    padding: 1rem;
+}
+
+.product-card {
+    transition: transform 0.3s;
+    margin-bottom: 20px;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    height: 200px;
+    object-fit: cover;
+}
+
+.was-validated .form-control:invalid {
+    border-color: #dc3545;
+}
+
+.was-validated .form-control:valid {
+    border-color: #198754;
+}
+
+.invalid-feedback {
+    display: none;
+    color: #dc3545;
+}
+
+.was-validated .form-control:invalid ~ .invalid-feedback {
+    display: block;
+}
+
+.navbar-brand {
+    color: #ffc107 !important;
+    font-weight: 700;
+}
+
+footer h5 {
+    color: #ffc107;
+}
+
+footer a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffc107 !important;
+}
+
+footer {
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        height: 400px;
+    }
+    
+    .banner-content {
+        margin: 0 auto;
+        text-align: center;
+    }
+    
+    .navbar-nav {
+        margin-top: 10px;
+    }
+}

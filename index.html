@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Sahan Thiranjaya" />
+  <title>Golden Steps - Premium Footwear</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .category-card {
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar Section-->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Golden Steps</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="promotions.html">Promotions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <form class="d-flex me-3">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-light" type="submit">Search</button>
+        </form>
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html"><i class="bi bi-cart"></i> Cart <span
+                class="badge bg-danger cart-count" id="cart-count">0</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="login.html"><i class="bi bi-person"></i> Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner Section-->
+  <section class="banner"
+    style="background: url('https://images.unsplash.com/photo-1650665699200-a8105d6000be?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center/cover no-repeat;">
+    <div class="w-50"></div>
+    <div class="banner-content w-50">
+      <h1>Your Perfect FIT is with US</h1>
+      <p>Your perfect fit for every occasion.</p>
+      <a href="products.html" class="btn btn-primary">SHOP NOW</a>
+    </div>
+  </section>
+
+  <!-- Category Section -->
+  <div class="container-fluid bg-light">
+    <h2 class="text-center py-3">Shop by Category</h2>
+    <div class="category-scroll px-3">
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img
+          src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Men's Wear">
+        <div class="card-body">
+          <h6>Men's Shoes</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=400&q=80"
+          alt="Women's Wear">
+        <div class="card-body">
+          <h6>Women's Shoes</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=400&q=80"
+          alt="Loafers">
+        <div class="card-body">
+          <h6>Loafers</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=400&q=80"
+          alt="Kids">
+        <div class="card-body">
+          <h6>Kids Shoes</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80"
+          alt="Sports">
+        <div class="card-body">
+          <h6>Sport Shoes</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img
+          src="https://images.unsplash.com/photo-1603191659812-ee978eeeef76?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Office Wears">
+        <div class="card-body">
+          <h6>Office Wears</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img
+          src="https://images.unsplash.com/photo-1603487742293-ccb3eafe20ea?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Sandals">
+        <div class="card-body">
+          <h6>Sandals</h6>
+        </div>
+      </div>
+      <div class="category-card" onclick="window.location.href='products.html'">
+        <img
+          src="https://images.unsplash.com/photo-1535486648131-54a1558cb3fc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Accessories">
+        <div class="card-body">
+          <h6>Accessories</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Products Section -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Featured Products</h2>
+    <div class="row" id="featured-products">
+      <!-- Dynamic List added by JS -->
+    </div>
+  </div>
+
+  <div class="container-fluid bg-dark text-white py-5"
+    style="background-color: rgba(33, 37, 41, 0.85) !important; backdrop-filter: blur(10px);">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+          <h3>Your Perfect FIT is with US</h3>
+          <p>Search and explore the difference of quality and fashion.</p>
+          <form class="d-flex justify-content-center mt-4">
+            <button class="btn btn-light" type="submit" style="background-color: rgba(255, 255, 255, 0.9);">Shop
+              Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section-->
+  <footer class="bg-dark text-light py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Golden Steps</h5>
+          <p>Your perfect fit for every occasion.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-light">Home</a></li>
+            <li><a href="products.html" class="text-light">Products</a></li>
+            <li><a href="about.html" class="text-light">About Us</a></li>
+            <li><a href="contact.html" class="text-light">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact Us</h5>
+          <p>Email: info@goldensteps.com</p>
+          <p>Phone: +1 (414) 123-4567</p>
+
+        </div>
+      </div>
+      <hr>
+      <div class="text-center">
+        <p>&copy; 2025 Golden Steps. All rights reserved. | Last updated: <span id="last-update"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="shared-products.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Function to get featured products
+    function renderFeaturedProducts() {
+      const products = getFeaturedProducts();
+      const container = document.getElementById('featured-products');
+
+      if (!container) return;
+
+      let productsHTML = '';
+
+      products.forEach(product => {
+        productsHTML += `
+          <div class="col-md-4 mb-4">
+            <div class="card product-card h-100">
+              <img src="${product.image}" class="card-img-top product-image" alt="${product.name}">
+              <div class="card-body">
+                <h5 class="card-title">${product.name}</h5>
+                <p class="card-text">
+                  <span class="fw-bold">$${product.price.toFixed(2)}</span>
+                </p>
+                <p class="card-text">
+                  <small class="text-muted">${product.category.join(', ')}</small>
+                </p>
+                <div class="d-grid">
+                  <button class="btn btn-outline-primary add-to-cart" data-id="${product.id}">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = productsHTML;
+
+      // Add event listeners
+      document.querySelectorAll('.add-to-cart').forEach(button => {
+        button.addEventListener('click', function () {
+          const productId = this.getAttribute('data-id');
+          addToCart(productId);
+          alert('Product added to cart!');
+        });
+      });
+    }
+
+    // Initialize featured products on page load
+    document.addEventListener('DOMContentLoaded', function () {
+      renderFeaturedProducts();
+    });
+  </script>
+</body>
+
+</html>
+
+<!-- References -->
+<!-- https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event -->
+<!-- https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll -->
+<!-- https://forum.freecodecamp.org/t/how-do-i-save-the-items-of-a-shopping-cart-in-the-local-storage/254745/2 -->

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promotions - Golden Steps</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      padding-top: 80px;
+      margin: 0;
+      padding: 0;
+    }
+    .promo-hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                  url('https://images.unsplash.com/photo-1595341888016-a392ef81b7de?auto=format&fit=crop&w=2070&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+      margin-bottom: 40px;
+      height: 500px;
+    }
+    .promo-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .promo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .promo-card .card-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+    .promo-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #ff6b6b;
+      color: white;
+      padding: 5px 15px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    .countdown-timer {
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #dc3545;
+    }
+.navbar-brand {
+    color: #ffc107 !important;
+    font-weight: 700;
+}
+
+footer h5 {
+    color: #ffc107;
+}
+
+footer a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffc107 !important;
+}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Golden Steps</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="promotions.html">Promotions</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <form class="d-flex me-3">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-outline-light" type="submit">Search</button>
+        </form>
+        <a class="nav-link position-relative" href="cart.html">
+          <i class="bi bi-cart fs-4"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">3</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="promo-hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Special Offers & Promotions</h1>
+      <p class="lead">Discover exclusive deals and limited-time discounts on premium footwear</p>
+      <div class="mt-4">
+        <div id="flash-sale-countdown" class="countdown-timer"></div>
+        <p class="mt-2">Until our flash sale ends!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <div class="container mb-4">
+    <div class="bg-white p-3 rounded shadow-sm">
+      <h4>Filter Promotions</h4>
+      <div class="d-flex flex-wrap gap-2 mt-2">
+        <button class="btn btn-outline-primary filter-btn active" data-filter="all">All Deals</button>
+        <button class="btn btn-outline-primary filter-btn" data-filter="flash">Flash Sales</button>
+        <button class="btn btn-outline-primary filter-btn" data-filter="clearance">Clearance</button>
+        <button class="btn btn-outline-primary filter-btn" data-filter="new">New Arrivals</button>
+        <button class="btn btn-outline-primary filter-btn" data-filter="bundle">Bundle Offers</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promotions tiles -->
+  <div class="container">
+    <div class="row g-4">
+      <!-- Promotion Section 1 -->
+      <div class="col-md-6 col-lg-4 promo-item" data-category="flash">
+        <div class="card promo-card h-100 position-relative">
+          <span class="promo-badge">FLASH SALE</span>
+          <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=464&q=80" class="card-img-top" alt="Sports Shoes">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">Sports Shoes Flash Sale</h5>
+              <p class="card-text">Get up to 40% off on selected sports shoes. Limited time offer!</p>
+              <div class="bg-light p-2 rounded text-center mb-2">
+                <small>Ends in:</small>
+                <div class="countdown-timer" data-end="2025-04-20T23:59:59">00:00:00</div>
+              </div>
+              <p>
+                <span class="badge bg-success">40% OFF</span>
+                <span class="text-muted text-decoration-line-through">$129.99</span>
+                <span class="fw-bold text-danger">$77.99</span>
+              </p>
+              <p class="mb-2"><strong>Promo Code:</strong> FLASH40</p>
+            </div>
+            <a href="#" class="btn btn-primary w-100 view-details-btn mt-2">Shop Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promotion Section 2 -->
+      <div class="col-md-6 col-lg-4 promo-item" data-category="clearance">
+        <div class="card promo-card h-100 position-relative">
+          <span class="promo-badge">CLEARANCE</span>
+          <img src="https://images.unsplash.com/photo-1542280756-74b2f55e73ab?auto=format&fit=crop&w=465&q=80" class="card-img-top" alt="Leather Boots">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">Leather Boots Clearance</h5>
+              <p class="card-text">Premium leather boots at never-before prices. Limited stock available.</p>
+              <p class="text-muted"><small>Offer ends: September 30, 2025</small></p>
+              <p>
+                <span class="badge bg-success">35% OFF</span>
+                <span class="text-muted text-decoration-line-through">$159.99</span>
+                <span class="fw-bold text-danger">$103.99</span>
+              </p>
+              <p class="mb-2"><strong>Promo Code:</strong> BOOTS35</p>
+            </div>
+            <a href="#" class="btn btn-primary w-100 view-details-btn mt-2">Shop Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promotion Section 3 -->
+      <div class="col-md-6 col-lg-4 promo-item" data-category="bundle">
+        <div class="card promo-card h-100 position-relative">
+          <span class="promo-badge">BUNDLE</span>
+          <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=465&q=80" class="card-img-top" alt="Family Bundle">
+          <div class="card-body">
+            <div>
+              <h5 class="card-title">Family Bundle Offer</h5>
+              <p class="card-text">Buy 2 pairs of shoes and get 1 free. Mix and match for the whole family.</p>
+              <p class="text-muted"><small>Offer ends: May 15, 2025</small></p>
+              <p>
+                <span class="badge bg-success">BUY 2 GET 1</span>
+                <span class="fw-bold text-danger">Save up to $89.99</span>
+              </p>
+              <p class="mb-2"><strong>Promo Code:</strong> FAMILYBUNDLE</p>
+            </div>
+            <a href="#" class="btn btn-primary w-100 view-details-btn mt-2">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <!-- Footer Section-->
+  <footer class="bg-dark text-light py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Golden Steps</h5>
+          <p>Your perfect fit for every occasion.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-light">Home</a></li>
+            <li><a href="products.html" class="text-light">Products</a></li>
+            <li><a href="about.html" class="text-light">About Us</a></li>
+            <li><a href="contact.html" class="text-light">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact Us</h5>
+          <p>Email: info@goldensteps.com</p>
+          <p>Phone: +1 (414) 123-4567</p>
+
+        </div>
+      </div>
+      <hr>
+      <div class="text-center">
+        <p>&copy; 2025 Golden Steps. All rights reserved. | Last updated: <span id="last-update"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Flash Sale Countdown
+      function updateCountdown() {
+        const now = new Date();
+        const endDate = new Date('2025-09-10T23:59:59');
+        const timeLeft = endDate - now;
+        const timerEl = document.getElementById('flash-sale-countdown');
+        if (timeLeft > 0) {
+          const d = Math.floor(timeLeft / (1000*60*60*24));
+          const h = Math.floor((timeLeft % (1000*60*60*24))/(1000*60*60));
+          const m = Math.floor((timeLeft % (1000*60*60))/(1000*60));
+          const s = Math.floor((timeLeft % (1000*60))/1000);
+          timerEl.textContent = `${d}d ${h}h ${m}m ${s}s`;
+        } else {
+          timerEl.textContent = 'Sale ended';
+        }
+      }
+      setInterval(updateCountdown, 1000);
+      updateCountdown();
+
+      // Filtering
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const promoItems = document.querySelectorAll('.promo-item');
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+          promoItems.forEach(item => {
+            if (filter === 'all' || item.dataset.category === filter) {
+              item.style.display = '';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Cart increment
+      let cartCount = 3;
+      const cartCountEl = document.getElementById('cart-count');
+      document.querySelectorAll('.view-details-btn').forEach(button => {
+        button.addEventListener('click', e => {
+          e.preventDefault();
+          cartCount++;
+          cartCountEl.textContent = cartCount;
+          alert('Product added to cart!');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
